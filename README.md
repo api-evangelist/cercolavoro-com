@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-CercoLavoro.com is a leading Italian job offers portal owned by WRP srl, operating since 2000. It provides a free public API that returns active job postings in Italy, described using schema.org JobPosting objects. No authentication is required, and the service includes detailed documentation, OpenAPI specification, and support resources. The platform connects candidates and companies through AI-driven matching, ensuring data security and GDPR compliance.
+CercoLavoro.com is an Italian job offers portal operated by WRP srl since 2000. It offers a free public API that returns active job postings across Italy, formatted as schema.org JobPosting objects. The API requires no authentication and is documented with a markdown guide and a full OpenAPI specification. It supports AI‑driven matching between candidates and employers while complying with GDPR and providing clear support resources for developers.
 
 **Areas:** JobSearch · Italy · Recruitment · API · Free
 
@@ -110,28 +110,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 32.3** — thin · rubric 0.30.0 · scored 2026-11-29
+**Kin Score 29.1** — thin · rubric 0.30.0 · scored 2026-11-29
 
 | Facet | Score |
 |---|---|
 | Discoverability | 91.1 |
-| Contract quality | 41.3 |
-| Contract governance | 65.5 |
+| Contract quality | 44.7 |
+| Contract governance | 31.8 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 21.4 |
 | Access clarity | 8.5 |
 
-**Agent readiness 24.9** — agent-aware
+**Agent readiness 20.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
